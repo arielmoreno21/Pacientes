@@ -22,7 +22,7 @@ public class Main {
             System.out.print("Seleccione una opción: ");
 
             opcion = sc.nextInt();
-            sc.nextLine(); // limpiar buffer
+            sc.nextLine(); // limpiar buffe
 
             switch (opcion) {
 
@@ -43,7 +43,7 @@ public class Main {
 
                 case 3:
 
-                    Paciente paciente = centro.llamarPaciente();
+                    Paciente paciente = centro.atenderPaciente();
 
                     if (paciente != null) {
 
